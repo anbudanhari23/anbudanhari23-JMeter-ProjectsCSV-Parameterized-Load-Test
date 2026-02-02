@@ -1,5 +1,0 @@
-Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
-HTTP Request 1,500,160,67,1276,130.44,0.000%,11.22914,15.42,1.79,1406.3
-HTTP Request 2,500,110,70,961,73.20,0.000%,11.43851,18.46,1.82,1652.8
-Debug Sampler,500,0,0,2,0.38,0.000%,11.46000,3.72,0.00,332.8
-TOTAL,1500,90,0,1276,109.34,0.000%,30.85785,34.07,3.27,1130.6
