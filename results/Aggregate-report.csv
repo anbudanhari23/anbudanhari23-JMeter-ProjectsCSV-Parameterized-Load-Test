@@ -1,0 +1,5 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+HTTP Request 1,500,160,102,292,377,731,67,1276,0.000%,11.22914,15.42,1.79
+HTTP Request 2,500,110,92,150,223,341,70,961,0.000%,11.43851,18.46,1.82
+Debug Sampler,500,0,0,1,1,1,0,2,0.000%,11.46000,3.72,0.00
+TOTAL,1500,90,84,222,277,548,0,1276,0.000%,30.85785,34.07,3.27
